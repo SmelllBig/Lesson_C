@@ -1,0 +1,2 @@
+bash ai_door_management_module
+bash ai_help/keygen.sh

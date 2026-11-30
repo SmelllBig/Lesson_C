@@ -1,0 +1,5 @@
+nano door_management_files/door_configuration/door_1.conf 
+изменил статус на 
+STATUS: OPEN  
+control + O
+control + X
